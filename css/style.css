@@ -1,0 +1,95 @@
+
+    @import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@100;200;300;400;500;600;700;800;900&family=Cairo:wght@700;900&family=Source+Serif+4:ital,opsz,wght@0,8..60,700;1,8..60,600&family=Work+Sans:wght@100;200;300;400;500;600;700;800;900&display=swap');
+    
+
+    html::-webkit-scrollbar{
+      width: 0.5rem;
+  }
+  
+  html::-webkit-scrollbar-track{
+      background-color: transparent;
+  }
+  
+  html::-webkit-scrollbar-thumb{
+      background-color: #d74338 ;
+      border-radius: 4rem;
+  }
+  
+
+    .navbar-brand:hover{
+      font-size: 30px !important;
+    }
+
+
+    .navbar-toggler{
+      background: #fff;
+    }
+
+   
+   
+    .btn-home:hover{
+      font-size: 18px !important;
+    }
+    
+    input::placeholder{
+      font-size: 13px !important;
+      color: #C0C0C0		 !important;
+    }
+
+    .img {
+      filter: drop-shadow(-5px -5px 10px #1b1b1b);
+    }
+    
+
+
+    @media (max-width :1400px){
+    
+    }
+
+
+    @media (max-width :881px){
+      .home .text{
+        margin-top: 12rem !important;
+        margin-left: 4rem !important;
+        width: 60% !important;
+      }
+
+      .img-about{
+        width: 420px !important;
+      }
+
+      .sec2-text{
+       font-size: 14px !important;
+      }
+    }
+
+
+    @media (max-width :768px){
+      .home .text{
+        margin-top:8rem !important;
+        margin-left: 2rem !important;
+        width: 80% !important;
+      }
+
+      .home .text p{
+        font-size:15px !important;
+        display: flex;
+      }
+
+      .sec2-text{
+        margin-left: 30px !important;
+        width: 95% !important;
+      }
+
+      .sec2-img{
+        order: 2;
+      }
+
+      .img-about{
+        width:492px !important;
+      }
+      
+    }
+
+
+    
